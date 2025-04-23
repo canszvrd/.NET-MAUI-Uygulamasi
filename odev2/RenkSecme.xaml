@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="odev2.RenkSecme"
+             Title="RenkSecme">
+    <VerticalStackLayout Padding="20">
+        <!-- Kırmızı Slider -->
+        <Label Text="Kırmızı (Red):" />
+        <Slider x:Name="redSlider" Minimum="0" Maximum="255" Value="128" ValueChanged="OnSliderValueChanged" />
+        <Label x:Name="redLabel" Text="Kırmızı: 128" />
+
+        <!-- Yeşil Slider -->
+        <Label Text="Yeşil (Green):" />
+        <Slider x:Name="greenSlider" Minimum="0" Maximum="255" Value="128" ValueChanged="OnSliderValueChanged" />
+        <Label x:Name="greenLabel" Text="Yeşil: 128" />
+
+        <!-- Mavi Slider -->
+        <Label Text="Mavi (Blue):" />
+        <Slider x:Name="blueSlider" Minimum="0" Maximum="255" Value="128" ValueChanged="OnSliderValueChanged" />
+        <Label x:Name="blueLabel" Text="Mavi: 128" />
+
+        <!-- Renk Kodu -->
+        <Label x:Name="colorCodeLabel" Text="#808080" FontAttributes="Bold" FontSize="20" />
+
+        <!-- Butonlar -->
+        <Button Text="Kopyala" Clicked="OnCopyClicked" />
+        <Button Text="Rastgele Renk" Clicked="OnRandomColorClicked" />
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="odev2.KrediHesap"
+             Title="KrediHesap">
+    <VerticalStackLayout Padding="20">
+        <!-- Kredi Türü Picker -->
+        <Label Text="Kredi Türü:" />
+        <Picker x:Name="krediTuruPicker">
+            <Picker.Items>
+                <x:String>İhtiyaç Kredisi</x:String>
+                <x:String>Taşıt Kredisi</x:String>
+                <x:String>Konut Kredisi</x:String>
+            </Picker.Items>
+        </Picker>
+
+        <!-- Kredi Tutarı Entry -->
+        <Label Text="Kredi Tutarı:" />
+        <Entry x:Name="krediTutariEntry"  Keyboard="Numeric" />
+
+        <!-- Faiz Oranı Entry -->
+        <Label Text="Faiz Oranı (%):" />
+        <Entry x:Name="faizOraniEntry"  Keyboard="Numeric" />
+
+        <!-- Vade Slider -->
+        <Label Text="Vade (Ay):" />
+        <Slider x:Name="vadeSlider" Minimum="12" Maximum="120" Value="12" ValueChanged="OnSliderValueChanged" />
+        <Label x:Name="vadeLabel" Text="Seçilen Vade: 12 Ay" />
+
+        <!-- Hesapla Butonu -->
+        <Button
+        Text="Hesapla"
+        Clicked="OnCalculateClicked"
+        BackgroundColor="DodgerBlue"
+        TextColor="White"
+        FontAttributes="Bold"
+        HorizontalOptions="Center"
+        VerticalOptions="Center" />
+
+        <!-- Sonuç Label -->
+        <Label x:Name="sonucLabel" Text="Sonuç: -" FontSize="20" FontAttributes="Bold" TextColor="Green" />
+    </VerticalStackLayout>
+</ContentPage>

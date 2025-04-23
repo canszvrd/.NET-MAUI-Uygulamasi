@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="odev2.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:odev2"
+    Shell.FlyoutBehavior="Flyout"
+    Title="odev2">
+
+    <ShellContent
+        Title="Giriş Syfası"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+    <ShellContent
+    Title="Kredi Hesap Sayfası"
+    ContentTemplate="{DataTemplate local:KrediHesap}"
+    Route="KrediHesap" />
+
+    <ShellContent
+    Title="Vücut Kitle İndeksi Hesap Sayfası"
+    ContentTemplate="{DataTemplate local:VKIHesap}"
+    Route="VKIHesap" />
+
+    <ShellContent
+    Title="Renk Seçim Sayfası"
+    ContentTemplate="{DataTemplate local:RenkSecme}"
+    Route="RenkSecme" />
+</Shell>
